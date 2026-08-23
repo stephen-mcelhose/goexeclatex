@@ -3,7 +3,7 @@
 | Page                                        | Summary                                                                     | Tags                                          |
 | ------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------- |
 | [[plan]]                                          | Stable architecture record: pipeline design, grammar, package layout, error policy   | goexeclatex, architecture, cli                      |
-| [[roadmap]]                                       | Forward-looking milestone tracker: current focus #20 library API, vFuture           | goexeclatex, roadmap, milestones                    |
+| [[roadmap]]                                       | Forward-looking milestone tracker: current focus #24 matrix spike, #16-19 nits, vFuture | goexeclatex, roadmap, milestones                    |
 | [[examples]]                                      | CLI examples: arithmetic, trig, AUPC (step + \\sum), WI, TH, subsample aggregates   | goexeclatex, examples, cli                          |
 | [[how-to]]                                        | User guide: stdin/-e/-p/-v flags, supported syntax, error handling, shell compose   | goexeclatex, cli, how-to                            |
 | [[latex-math-evaluable-spec]]                     | Catalogue of LaTeX math constructs with numeric evaluation semantics                 | latex, math, spec, goexeclatex                      |

@@ -15,8 +15,9 @@ and is therefore in scope for [[goexeclatex-gap-analysis]]. Purely typographic
 commands (spacing, font sizing, alignment) are excluded.
 
 Source: AMS Short Math Guide v2.0 (2017), Michael Downes / AMS. Raw file:
-`~/wiki/raw/short-math-guide.tex` (LPPL 1.3c). Converted to Markdown via pandoc
-3.10.2 and read in full. Overleaf symbol reference used only for initial framing.
+[[raw/short-math-guide]] (`docs/raw/short-math-guide.tex`, LPPL 1.3c). Converted
+to Markdown via pandoc 3.10.2 and read in full. Overleaf symbol reference used
+only for initial framing.
 
 ---
 
@@ -173,5 +174,5 @@ Source: AMS Short Math Guide v2.0 (2017), Michael Downes / AMS. Raw file:
 ## Sources
 
 - AMS Short Math Guide v2.0 (2017), Michael Downes / AMS: https://ctan.org/pkg/short-math-guide
-- Raw source (read in full): `~/wiki/raw/short-math-guide.tex` — LPPL 1.3c, © AMS
+- Raw source (read in full): [[raw/short-math-guide]] (`docs/raw/short-math-guide.tex`) — LPPL 1.3c, © AMS
 - Overleaf symbol reference (initial framing only): https://www.overleaf.com/learn/latex/List_of_Greek_letters_and_math_symbols

@@ -19,7 +19,7 @@ development of goexeclatex and adjacent projects.
 ## Directory Structure
 
 Pages are organised into subdirectories by kind.  The subdirectory **is part
-of the slug** (e.g. `specs/lexer`, `adrs/adr-001-char-mode`).
+of the slug** (e.g. `specs/lexer`, `adrs/adr-001-lexer-ingroup-param`).
 
 | Directory  | Purpose                                              |
 | ---------- | ---------------------------------------------------- |
@@ -35,14 +35,14 @@ one is added.
 ## Conventions
 
 - **Page slugs**: `kebab-case`, relative to `WIKI_ROOT` including the
-  subdirectory — e.g. `specs/lexer`, `adrs/adr-001-char-mode`, `plan`.
+  subdirectory — e.g. `specs/lexer`, `adrs/adr-001-lexer-ingroup-param`, `plan`.
 - **Filenames**: `<slug>.md` — the slug maps 1-to-1 to the file path under
   `WIKI_ROOT`.
 - **Frontmatter**: OKF — required `type`, `title`, `description`, `timestamp`
   (ISO-8601 UTC); optional `resource`, `tags`.
 - **Cross-references**: `[[slug]]` wikilinks where slug includes the
   subdirectory prefix when the target is not in the root —
-  e.g. `[[specs/lexer]]`, `[[adrs/adr-001-char-mode]]`.
+  e.g. `[[specs/lexer]]`, `[[adrs/adr-001-lexer-ingroup-param]]`.
 - **Sources section**: every page ends with `## Sources` listing its raw inputs.
 
 ## Operations
