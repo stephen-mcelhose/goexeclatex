@@ -54,7 +54,7 @@ See [`docs/how-to.md`](docs/how-to.md) for flags (`-e`, `-v`, `-p`), stdin/`prin
 
 ## Status
 
-Early development. Public library API: [issue #20](https://github.com/stephen-mcelhose/goexeclatex/issues/20).
+Early development. Public library API shipped ([issue #20](https://github.com/stephen-mcelhose/goexeclatex/issues/20), closed). Current focus: matrix math spike ([issue #24](https://github.com/stephen-mcelhose/goexeclatex/issues/24)).
 
 ## License
 

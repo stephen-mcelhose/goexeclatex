@@ -14,20 +14,29 @@ For architecture context see [[plan]]. For the decision to split these documents
 
 ## Current focus
 
-**Product:** [#20](https://github.com/stephen-mcelhose/goexeclatex/issues/20) — public Go library API on `feat/20-public-library-api` (Tasks 0–4 done; GAN checklist posted; awaiting commit/PR/merge). Spec: [[specs/library]]; decision: [[adrs/adr-017-public-library-api]]. Artifacts: `.agents/issues/issue-20/`.
+**Product:** [#24](https://github.com/stephen-mcelhose/goexeclatex/issues/24) — SPIKE: matrix math (evaluable subset, gonum, usability); charter at [[spike-matrix-math]]. No implementation until the spike lands a recommendation (scope, surface, dependency).
 
-After merge of #20: vFuture (#7) or remaining `\mod`/`\pmod`/`\pod` if needed. Spec for shipped v0.4: [[specs/parser-extensions]]. Matrix work stays behind spike [#24](https://github.com/stephen-mcelhose/goexeclatex/issues/24) / [[spike-matrix-math]] until a recommendation lands.
+[#20](https://github.com/stephen-mcelhose/goexeclatex/issues/20) (public Go library API) is **closed and merged**. Spec: [[specs/library]]; decision: [[adrs/adr-017-public-library-api]].
+
+Four code-quality nits from #8 review remain open and unfixed: [#16](https://github.com/stephen-mcelhose/goexeclatex/issues/16) (`gcdArgs` int64 overflow), [#17](https://github.com/stephen-mcelhose/goexeclatex/issues/17) (`gcd2` unreachable guard), [#18](https://github.com/stephen-mcelhose/goexeclatex/issues/18) (`parseFloor`/`parseCeil` unreachable guards), [#19](https://github.com/stephen-mcelhose/goexeclatex/issues/19) (`BMOD` redundant reassignment). All low-impact; no behavioural change if left as-is.
+
+After #24 closes: vFuture (#7) or remaining `\mod`/`\pmod`/`\pod` if needed. Spec for shipped v0.4: [[specs/parser-extensions]].
 
 | Issue | Title | Priority |
 | ----- | ----- | -------- |
-| [#20](https://github.com/stephen-mcelhose/goexeclatex/issues/20) | Public Go library API (separate from CLI) | **Current** — implemented on branch; close on merge |
-| [#24](https://github.com/stephen-mcelhose/goexeclatex/issues/24) | SPIKE: matrix math (evaluable subset, gonum, usability) | Exploration — no implementation |
+| [#24](https://github.com/stephen-mcelhose/goexeclatex/issues/24) | SPIKE: matrix math (evaluable subset, gonum, usability) | **Current** — exploration, no implementation |
+| [#16](https://github.com/stephen-mcelhose/goexeclatex/issues/16) | `gcdArgs` silently overflows for inputs > `math.MaxInt64` | Low — code-quality nit |
+| [#17](https://github.com/stephen-mcelhose/goexeclatex/issues/17) | `gcd2` contains unreachable negative-result guard | Low — code-quality nit |
+| [#18](https://github.com/stephen-mcelhose/goexeclatex/issues/18) | `parseFloor`/`parseCeil` open-token guards are unreachable | Low — code-quality nit |
+| [#19](https://github.com/stephen-mcelhose/goexeclatex/issues/19) | `BMOD` branch redundantly re-assigns op from `tok.Value` | Low — code-quality nit |
+| ~~[#20](https://github.com/stephen-mcelhose/goexeclatex/issues/20)~~ | ~~Public Go library API (separate from CLI)~~ | ✅ closed — merged #22 |
 | ~~[#8](https://github.com/stephen-mcelhose/goexeclatex/issues/8)~~ | ~~v0.4 parser extensions~~ | ✅ closed — merged #14 |
 | ~~[#15](https://github.com/stephen-mcelhose/goexeclatex/issues/15)~~ | ~~Host agent skills (C+B)~~ | ✅ closed — [[adrs/adr-016-self-host-agent-skills]] |
 | ~~[#1](https://github.com/stephen-mcelhose/goexeclatex/issues/1)~~ | ~~Pre-pass byte offset drift corrupts downstream error positions~~ | ✅ closed — ADR-013 |
 | ~~[#2](https://github.com/stephen-mcelhose/goexeclatex/issues/2)~~ | ~~Spec gaps identified in GAN review (§6.1.3, whitespace, group context)~~ | ✅ closed |
 | [#3](https://github.com/stephen-mcelhose/goexeclatex/issues/3) | UTF-8 char-mode error message shows raw byte instead of full rune | Low — deferred (ADR-002) |
 | [#4](https://github.com/stephen-mcelhose/goexeclatex/issues/4) | Revisit: allow positional arg as expression shorthand | Design decision |
+| [#23](https://github.com/stephen-mcelhose/goexeclatex/issues/23) | Lessons learned: AI/agent operating model | Open — retrospective doc |
 
 ---
 

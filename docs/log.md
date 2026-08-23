@@ -110,3 +110,19 @@ Expanded [[examples]] with named calculated-process cases: AUPC step + `\sum` fo
 ## [2026-08-15] spike | matrix math charter (#24)
 
 Opened [#24](https://github.com/stephen-mcelhose/goexeclatex/issues/24) and [[spike-matrix-math]]: explore evaluable subset (`\det` vs matrix×matrix), gonum dependency, usability vs scalar `Eval`. Roadmap vFuture + [[latex-math-evaluable-spec]] cross-linked; no implementation.
+
+## [2026-08-23] lint | 7 pages deep-reviewed, 6 issues found, 6 fixed
+
+Deep targeted pass (frontmatter/orphan/dangling-link sweep across all 33 pages, then close read + live CLI verification on how-to.md, roadmap.md, README.md, AGENTS.md, docs/AGENTS.md, latex-math-evaluable-spec.md, spike-matrix-math.md).
+
+Issues found and fixed:
+- **Factual bug (1):** how-to.md error-handling example claimed `undefined_var` → `error: undefined symbol: undefined_var`; verified against built binary — `_` is the subscript operator (ADR-013), so it actually evaluates as `undefined_{var}` → `error: undefined symbol: var`. Replaced example with `undefinedvar` (no underscore) so the printed error matches the identifier.
+- **Stale (1):** roadmap.md "Current focus" still pointed at #20 (public library API) as in-flight; #20 is closed/merged (verified via `gh issue view`). Rewrote Current focus to #24 (matrix spike, still open) and added the four open code-quality issues from #8 review (#16 gcd overflow, #17 gcd2 dead guard, #18 floor/ceil unreachable guards, #19 BMOD redundant reassign) plus #23 (agent operating-model retrospective) to the tracking table — all previously undocumented in roadmap.
+- **Dangling link / stale example (3 occurrences, 1 fix):** docs/AGENTS.md cited a non-existent `adrs/adr-001-char-mode` slug in three places; real ADR-001 is `adr-001-lexer-ingroup-param`. Corrected all three.
+- **Stale path (1):** latex-math-evaluable-spec.md referenced raw source at `~/wiki/raw/short-math-guide.tex` (pre-in-repo-migration path) in two places; corrected to `[[raw/short-math-guide]]` / `docs/raw/short-math-guide.tex`.
+- **Stale status (1):** README.md "Status" section still called #20 open; updated to reflect closure and current focus (#24).
+- **Index gap (1):** index.md roadmap summary row still said "current focus #20 library API"; updated to #24 spike + open nits.
+
+Verified via live build (`go build ./cmd/goexeclatex`) that every arithmetic/CLI example in how-to.md, examples.md, and specs/cli.md still produces the documented output — no further drift found there. specs/library.md, specs/parser-extensions.md, specs/eval.md, goexeclatex-gap-analysis.md, and the ADR frontmatter convention were read in full and cross-checked against source (errors.go, goexeclatex.go, internal/eval/functions.go, internal/parser/parser.go) — all normative claims still accurate; no changes needed.
+
+Advisory (not fixed — tracked in GH, not a docs issue): open issues #16–#19 are real unfixed code-quality nits in `internal/eval/functions.go` and `internal/parser/parser.go` (dead guards, overflow, redundant reassignment); now surfaced in roadmap.md so they're not silently lost.

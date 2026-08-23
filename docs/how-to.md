@@ -165,8 +165,8 @@ printf '%s\n' '\sqrt{-1}' | goexeclatex
 # error: domain error: sqrt of negative
 # exit 2
 
-printf '%s\n' 'undefined_var' | goexeclatex
-# error: undefined symbol: undefined_var
+printf '%s\n' 'undefinedvar' | goexeclatex
+# error: undefined symbol: undefinedvar
 # exit 2
 ```
 
